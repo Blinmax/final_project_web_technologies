@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Золотая стажировка</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+    <section class="hero">
+        <div class="header__content">
+            <header class="header">
+                <div class="header__container container flex">
+                    <div class="burger" id="burger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="sidebar" id="sidebar">
+                        <span class="sidebar-close" id="sidebarClose">&times;</span>
+                        <a href="#about">Об институте</a>
+                        <a href="#how">Как поступить</a>
+                        <a href="#programs">Программы</a>
+                        <a href="#faq">FAQ</a>
+                        <a href="#contacts">Контакты</a>
+                    </div>
+                    <a href="" class="header__logo">
+                        <img src="img/logo_urfu.svg" alt="УрФУ">
+                    </a>
+                    <nav class="nav" style="margin-right: auto;">
+                        <ul class="nav__list flex">
+                            <li class="nav__item">
+                                <a href="#about" class="nav__link nav-link">
+                                    Об институте
+                                </a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="#how" class="nav__link nav-link">
+                                    Как поступить
+                                </a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="#programs" class="nav__link nav-link">
+                                    Программы
+                                </a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="#faq" class="nav__link nav-link">
+                                    FAQ
+                                </a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="#contacts" class="nav__link nav-link">
+                                    Контакты
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <button class="header__button btn" id="review-button">
+                        Обратная связь
+                    </button>
+                </div>
+            </header>
+        </div>
+        <div class="hero__container container flex">
+            <div class="hero__descr flex">
+                <div class="hero__descr-left">
+                    <h1 class="hero__title">Магистратура</h1>
+                    <p class="hero__text">Химико-технологический институт УрФУ</p>
+                </div>
+                <div class="hero__descr-right flex">
+                    <p class="hero__descr-left-text">
+                        Практико-ориентированное образование через прикладную и фундаментальную науку мирового уровня
+                    </p>
+                    <a href="" class="hero__descr-more link">
+                        Смотреть программы
+                    </a>
+                </div>
+            </div>
+        </div>
+        <svg width="1600" height="294" viewBox="0 0 1600 294" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M790.883 0.0856956C782.57 -0.322002 772.283 0.715641 759.981 3.39974C661.695 24.8451 606.511 88.9642 603.611 151.834C603.182 161.12 603.896 170.371 605.779 179.444C464.693 234.901 257.652 270.098 0.353394 221.259L0 223.121C257.474 271.993 464.771 236.843 606.186 181.32C610.921 202.277 621.938 222.225 639.569 239.382C665.326 264.449 705.157 283.521 760.052 291.166C865.71 305.879 936.612 241.286 995.703 187.453C998.137 185.236 1000.55 183.037 1002.95 180.862C1018.1 167.102 1032.52 154.328 1046.61 144.084C1060.71 133.838 1074.44 126.162 1088.22 122.556C1101.98 118.956 1115.82 119.403 1130.18 125.447C1144.56 131.499 1159.52 143.189 1175.46 162.177C1239.68 238.668 1310.98 258.092 1383.71 256.276C1420.05 255.369 1456.74 249.163 1493.06 242.149C1500.46 240.72 1507.85 239.257 1515.21 237.798C1544.01 232.096 1572.47 226.458 1600.31 223.131L1600.08 221.249C1572.17 224.587 1543.61 230.242 1514.81 235.947C1507.45 237.403 1500.08 238.863 1492.7 240.289C1456.39 247.3 1419.83 253.479 1383.67 254.382C1311.4 256.186 1240.7 236.93 1176.91 160.959C1160.85 141.831 1145.66 129.908 1130.91 123.7C1116.14 117.484 1101.88 117.025 1087.74 120.723C1073.64 124.414 1059.69 132.24 1045.5 142.551C1031.31 152.863 1016.83 165.702 1001.67 179.459C999.316 181.599 996.942 183.762 994.549 185.941C935.351 239.862 865.071 303.877 760.314 289.289C705.709 281.685 666.289 262.742 640.89 238.024C623.44 221.043 612.588 201.318 607.97 180.617C638.146 168.686 665.295 155.832 689.264 142.682C723.344 123.982 751.004 104.677 771.792 86.5604C792.565 68.457 806.531 51.494 813.15 37.4654C816.46 30.4508 817.966 24.0987 817.503 18.6685C817.036 13.1982 814.57 8.71221 810.066 5.51686C805.596 2.34628 799.187 0.492947 790.883 0.0856956ZM607.568 178.739C605.766 169.921 605.087 160.937 605.503 151.921C608.353 90.1552 662.669 26.5718 760.385 5.25082C772.584 2.58913 782.696 1.58108 790.79 1.97805C798.894 2.37547 804.902 4.17716 808.97 7.06221C813.002 9.9225 815.194 13.8927 815.615 18.8296C816.04 23.8065 814.666 29.8123 811.436 36.6569C804.977 50.3464 791.232 67.1062 770.547 85.1321C749.878 103.145 722.335 122.375 688.352 141.02C664.532 154.09 637.553 166.869 607.568 178.739Z" fill="white"/>
+        </svg>
+        <img src="img/left.png" alt="" style="position:absolute;bottom:0;left:0;width:50%; height:75%;">
+        <img src="img/right.png" alt="" style="position:absolute;bottom:0;right:0;width:50%;height:75%;">
+    </section>
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__container flex">
+                <div class="about__descr-left">
+                    <h2 class="about__title section-title">
+                        Об институте
+                    </h2>
+                    <p class="about__text">
+                        ХТИ - это глубокие научные и образовательные традиции, а также высококвалифицированные сотрудники, обладающие богатым опытом в решении разноплановых фундаментальных и прикладных задач в области современной химии и химической технологии.
+                    </p>
+                    <a href="" class="about__href blue-link">
+                        Посетить сайт института
+                    </a>
+                    <br><button class="about__button btn">Поступить</button>
+                </div>
+                <div class="about__descr-right flex">
+                    <div class="about__descr-right-up flex">
+                        <iframe width="496" height="276" src="https://rutube.ru/play/embed/03d5c980d74aa8d4a5ef45d00021aef2/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                        <iframe width="496" height="279" src="https://rutube.ru/play/embed/5118b34b9ef5d7228157fbfa855bea09/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                    </div>
+                    <div class="about__descr-right flex">
+                        <ul class="about__list flex">
+                            <li class="about__item">
+                                <h3 class="about__item-title">
+                                    25
+                                </h3>
+                                <p class="about__item-descr">
+                                    Российских и зарубежных академических партнеров
+                                </p>
+                            </li>
+                            <li class="about__item">
+                                <h3 class="about__item-title">
+                                    20
+                                </h3>
+                                <p class="about__item-descr">
+                                    Крупных индустриальных партнеров
+                                </p>
+                            </li>
+                            <li class="about__item">
+                                <h3 class="about__item-title">
+                                    150
+                                </h3>
+                                <p class="about__item-descr">
+                                    Бюджетных мест по программам магистратуры
+                                </p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="how" id="how">
+        <div class="container">
+            <div class="switch flex">
+                <h2 class="section-title">
+                    Как поступить?
+                </h2>
+                <div class="switch__button-container flex">
+                    <p class="switch__budget selected">Бюджет</p>
+                    <button class="switch__button">
+                        <div class="switcher"></div>
+                    </button>
+                    <p class="switch__contract">Контракт</p>
+                </div>
+            </div>
+            <div class="budget step">
+                <ul class="step__list flex">
+                    <li class="step__item flex">
+                        <img src="img/step 1.svg">
+                        <div class="step__item-descr">
+                            <h3 class="step__item-title">
+                                Узнайте о поступлении
+                            </h3>
+                            <p class="step__item-rules">
+                                Правила приема
+                            </p>
+                            <p class="step__item-dates">
+                                Сроки подачи документов
+                            </p>
+                            <p class="step__item-ochn">
+                                Очная форма обучения:
+                            </p>
+                            <p class="step__item-ochn-date">
+                                20.06 - 08.08
+                            </p>
+                            <p class="step__item-zaoochn">
+                                Очно-заочная форма обучения:
+                            </p>
+                            <p class="step__item-zaoochn-date">
+                                20.06 - 08.08
+                            </p>
+                        </div>
+                    </li>
+                    <li class="step__item flex">
+                        <img src="img/step 2.svg">
+                        <div class="step__item-descr">
+                            <h3 class="step__item-title">
+                                Выберите образовательную программу
+                            </h3>
+                            <p class="step__item-rules">
+                                Каталог образовательных программ
+                            </p>
+                            <a href="" class="a-style blue-link">
+                                Смотреть программы
+                            </a>
+                        </div>
+                    </li>
+                    <li class="step__item flex">
+                        <img src="img/step 3.svg">
+                        <div class="step__item-descr">
+                            <h3 class="step__item-title">
+                                Подайте документы
+                            </h3>
+                            <p class="step__item-rules">
+                                Подать документы онлайн через личный кабинет абитуриента
+                            </p>
+                            <a href="" class="a-style blue-link">
+                                Регистрация
+                            </a>
+                        </div>
+                    </li>
+                    <li class="step__item flex">
+                        <img src="img/step 4.svg">
+                        <div class="step__item-descr">
+                            <h3 class="step__item-title">
+                                Пройдите вступительные испытания
+                            </h3>
+                            <p class="step__item-rules">
+                                Период сдачи вступительных испытаний
+                            </p>
+                            <p class="step__item-ochn">
+                                Очная форма обучения:
+                            </p>
+                            <p class="step__item-ochn-date">
+                                04.07 - 13.08
+                            </p>
+                            <p class="step__item-zaoochn">
+                                Очно-заочная форма обучения:
+                            </p>
+                            <p class="step__item-zaoochn-date">
+                                04.07 - 13.09 и 22.08 - 12.09
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="contract step hidden">
+                <ul class="step__list flex">
+                    <li class="step__item flex">
+                        <img src="img/step 1.svg">
+                        <div class="step__item-descr">
+                            <h3 class="step__item-title">
+                                Узнайте о поступлении
+                            </h3>
+                            <p class="step__item-rules">
+                                Правила приема
+                            </p>
+                            <p class="step__item-dates">
+                                Сроки подачи документов
+                            </p>
+                            <p class="step__item-ochn">
+                                Очная форма обучения:
+                            </p>
+                            <p class="step__item-ochn-date">
+                                20.06 - 23.09
+                            </p>
+                            <p class="step__item-zaoochn">
+                                Очно-заочная и заочная формы обучения:
+                            </p>
+                            <p class="step__item-zaoochn-date">
+                                20.06 - 28.10
+                            </p>
+                        </div>
+                    </li>
+                    <li class="step__item flex">
+                        <img src="img/step 2.svg">
+                        <div class="step__item-descr">
+                            <h3 class="step__item-title">
+                                Выберите образовательную программу
+                            </h3>
+                            <p class="step__item-rules">
+                                Каталог образовательных программ
+                            </p>
+                            <a href="" class="a-style blue-link">
+                                Смотреть программы
+                            </a>
+                        </div>
+                    </li>
+                    <li class="step__item flex">
+                        <img src="img/step 3.svg">
+                        <div class="step__item-descr">
+                            <h3 class="step__item-title">
+                                Подайте документы
+                            </h3>
+                            <p class="step__item-rules">
+                                Подать документы онлайн через личный кабинет абитуриента
+                            </p>
+                            <a href="" class="a-style blue-link">
+                                Регистрация
+                            </a>
+                        </div>
+                    </li>
+                    <li class="step__item flex">
+                        <img src="img/step 4.svg">
+                        <div class="step__item-descr">
+                            <h3 class="step__item-title">
+                                Пройдите вступительные испытания
+                            </h3>
+                            <p class="step__item-rules">
+                                Период сдачи вступительных испытаний
+                            </p>
+                            <p class="step__item-ochn">
+                                Очная форма обучения:
+                            </p>
+                            <p class="step__item-ochn-date">
+                                04.07 - 13.08 и 22.08 - 24.09
+                            </p>
+                            <p class="step__item-zaoochn">
+                                Очно-заочная и заочная формы обучения:
+                            </p>
+                            <p class="step__item-zaoochn-date">
+                                04.07 - 13.08 и 22.08 - 29.10
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="programs" id="programs">
+        <div class="container">
+            <h2 class="section-title">
+                Программы
+            </h2>
+            <div id="cards" class="cards-grid"></div>
+        </div>
+    </section>
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">
+                Часто задаваемые вопросы
+            </h2>
+            <div class="accordion">
+                <div class="accordion__item">
+                <div class="accordion__header">
+                    <span>Зачем мне магистратура?</span>
+                    <span class="accordion__icon">+</span>
+                </div>
+
+                <div class="accordion__content">
+                    <p>
+                        Магистратура поможет прокачать ваши компетенции по текущей
+                        специальности, либо откроет дорогу к совершенно новой профессии —
+                        поступить можно на любую программу. Диплом магистратуры будет
+                        полезен для кандидатов на руководящие позиции, ведь магистранты
+                        приобретают необходимые управленческие навыки и развиваются в науке.
+                    </p>
+                </div>
+            </div>
+
+            <div class="accordion__item">
+                <div class="accordion__header">
+                    <span>Магистратура и наука: два в одном?</span>
+                    <span class="accordion__icon">+</span>
+                </div>
+
+                <div class="accordion__content">
+                    <p>
+                        Да. Магистратура сочетает углублённую подготовку и участие
+                        в научно-исследовательских проектах.
+                    </p>
+                </div>
+            </div>
+
+            <div class="accordion__item">
+                <div class="accordion__header">
+                    <span>Магистратура и ее партнеры: что может получить магистрант?</span>
+                    <span class="accordion__icon">+</span>
+                </div>
+
+                <div class="accordion__content">
+                    <p>
+                        Практику, стажировки, реальные кейсы и предложения о трудоустройстве.
+                    </p>
+                </div>
+            </div>
+
+            <div class="accordion__item">
+                <div class="accordion__header">
+                    <span>Магистратура — это шаг к аспирантуре?</span>
+                    <span class="accordion__icon">+</span>
+                </div>
+
+                <div class="accordion__content">
+                    <p>
+                        Да, магистратура является необходимым этапом для поступления
+                        в аспирантуру.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">
+                Отзывы выпускнинков
+            </h2>
+            <div id="cards-container" class="cards-grid"></div>
+        </div>
+    </section>
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <h2 class="section-title">
+                Контакты
+            </h2>
+            <div class="contacts__content">
+                <div class="contacts__body">
+                    <div class="contacts__list">
+                        <div class="contacts__item">
+                            <div class="contacts__item-label">
+                                Горячая линия
+                            </div>
+                            <div class="contacts__item-text">
+                                +7 (912) 297-65-99 hti-urfu@mail.ru
+                            </div>
+                        </div>
+                        <div class="contacts__item">
+                            <div class="contacts__item-label">
+                                Приемная комиссия
+                            </div>
+                            <div class="contacts__item-text">
+                                г. Екатеринбург, ул. Мира, 19
+                            </div>
+                        </div>
+                        <div class="contacts__item">
+                            <div class="contacts__item-label">
+                                Дирекция института
+                            </div>
+                            <div class="contacts__item-text">
+                                г. Екатеринбург, ул. Мира, 28
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contacts__links">
+                        <a href="" class="contacts__link a-style blue-link">
+                            ВКонтакте
+                        </a>
+                        <a href="" class="contacts__link a-style blue-link">
+                            Написать в Telegram
+                        </a>
+                        <a href="" class="contacts__link a-style blue-link">
+                            Посетить сайт института
+                        </a>
+                    </div>
+                </div>
+                <div class="contacts__right">
+                    <h3 class="contacts__right-title">
+                        Приемная комиссия
+                    </h3>
+                    <form class="contacts__form" data-validate>
+                        <div class="contacts__form-group">
+                            <input
+                                name="fullname"
+                                type="text"
+                                placeholder="ФИО"
+                                required
+                                minlength="3"
+                                data-error="Введите ФИО (минимум 3 символа)"
+                            >
+                        </div>
+                        <div class="flex" style="gap: 50px;">
+                            <div class="contacts__form-group">
+                                <input
+                                    name="email"
+                                    type="email"
+                                    placeholder="Email"
+                                    required
+                                    data-error="Введите корректный Email"
+                                >
+                            </div>
+                            <div class="contacts__form-group">
+                                <input
+                                    name="phone"
+                                    type="tel"
+                                    placeholder="Контактный телефон"
+                                    required
+                                    pattern="^\+?[0-9\s\-\(\)]{10,}$"
+                                    data-error="Введите корректный номер телефона"
+                                >
+                            </div>
+                        </div>
+                        <button type="submit" class="contacts__form-btn btn">
+                            Получить консультацию
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer></footer>
+
+    <template id="feedbackFormTemplate">
+        <h2 class="modal-title">Обратная связь</h2>
+        <form data-validate class="review__form">
+            <div class="contacts__form-group">
+                <input
+                    name="fullname"
+                    type="text"
+                    placeholder="ФИО"
+                    required
+                    minlength="3"
+                    data-error="Введите ФИО"
+                >
+            </div>
+
+            <div class="contacts__form-group">
+                <input
+                    name="email"
+                    type="email"
+                    placeholder="Email"
+                    required
+                    data-error="Введите корректный Email"
+                >
+            </div>
+
+            <div class="contacts__form-group">
+                <textarea
+                    name="message"
+                    placeholder="Сообщение"
+                    required
+                    minlength="10"
+                    data-error="Минимум 10 символов"
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Отправить
+            </button>
+        </form>
+    </template>
+
+</body>
+<script src="./script/script.js" type="module"></script>
+</html>
